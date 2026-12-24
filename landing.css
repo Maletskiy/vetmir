@@ -9,6 +9,7 @@
   --papaya-cream: #F7F0E3;
   --papaya-sky: #A8CAD7;
   --papaya-olive: #5E6950;
+  --papaya-brown: #9D5F1F;
   --forest: #214F6D;
   --forest-deep: #183E57;
   --green: #2C6A8A;
@@ -472,7 +473,11 @@ body.landing { background: var(--cream); }
 .pricing-head p, .pricing-foot { color: rgba(247, 240, 227, .86); }
 .price-card { border-color: rgba(247, 240, 227, .26); background: rgba(24, 62, 87, .1); }
 .price-card--pilot { background: var(--cream); color: var(--ink); border-color: var(--cream); }
-.price-card--zero { background: rgba(24, 62, 87, .32); }
+.price-card:nth-child(2) { background: var(--papaya-brown); color: var(--cream); border-color: rgba(247, 240, 227, .3); }
+.price-card:nth-child(2) p, .price-card:nth-child(2) .price-label { opacity: 1; }
+.price-card--zero { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+.price-card--zero p { opacity: .82; color: var(--ink); }
+.price-card--zero .price-label { opacity: .75; color: var(--ink); }
 .price-card p { opacity: .88; }
 .price-card--pilot p { opacity: .82; }
 .pricing-foot { border-top-color: rgba(247, 240, 227, .25); }
