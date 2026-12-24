@@ -13,7 +13,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" as="image" href="images/landing/hero-cat-dog.jpg">
   <link rel="stylesheet" href="medeo.css">
-  <link rel="stylesheet" href="landing.css?v=9">
+  <link rel="stylesheet" href="landing.css?v=10">
   <script>document.documentElement.classList.add('js');</script>
   <noscript><style>[data-preloader]{display:none!important}.faq-panel{grid-template-rows:1fr!important}</style></noscript>
 </head>
@@ -85,7 +85,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="landing-container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow" data-hero="eyebrow"><span class="dot"></span>Для ветеринарных аптек и зоомагазинов Екатеринбурга</p>
+
           <h1 id="hero-title" data-hero-title>Аптека, которую <em>находят</em> в нужный момент</h1>
           <p class="hero-lead" data-hero="lead">Ветмир показывает жителям города, где есть нужный препарат. Человек бронирует его с самовывозом в вашей аптеке. Свой сайт, реклама и лишние звонки не нужны</p>
           <div class="hero-actions" data-hero="actions">
@@ -199,7 +199,7 @@
         <img src="images/landing/cat-rest.jpg" width="1400" height="933" alt="Кошка лежит на мягком пледе" loading="lazy">
       </figure>
       <div class="landing-container photo-break__content">
-        <p class="eyebrow eyebrow-light" data-reveal><span class="dot dot-sun"></span>Ветмир</p>
+
         <blockquote id="brand-quote" data-split>Мы не продаём препараты. Мы делаем помощь ближе</blockquote>
         <p class="photo-break__caption" data-reveal>Этот сервис про доверие. К нему возвращаются, когда забота нужна снова</p>
       </div>
@@ -306,18 +306,20 @@
         <div class="action-grid">
           <article class="action-card action-card--demo" data-reveal>
             <span class="action-num">01</span>
-            <figure class="action-qr">
-              <img src="qr-vetmir.png" width="150" height="150" alt="QR-код: открыть демо Ветмир на телефоне">
-              <figcaption>для просмотра на телефоне</figcaption>
-            </figure>
             <div class="action-card__copy">
               <p class="action-kicker">Демо</p>
               <h3>Пройдите путь покупателя</h3>
               <p>Откройте прототип на телефоне: каталог, карточка препарата, бронь и кабинет аптеки. Регистрация не нужна</p>
             </div>
-            <div class="action-card__bottom">
-              <a class="btn btn-sun btn-xl" href="index.html">Открыть демо <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
-              <a class="btn btn-outline-light btn-xl" href="pharmacy.html">Открыть кабинет аптеки <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <div class="action-card__footer">
+              <div class="action-card__bottom">
+                <a class="btn btn-sun btn-xl" href="index.html">Открыть демо <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                <a class="btn btn-outline-light btn-xl" href="pharmacy.html">Открыть кабинет аптеки <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+              </div>
+              <figure class="action-qr">
+                <figcaption>для просмотра на телефоне</figcaption>
+                <img src="qr-vetmir.png" width="150" height="150" alt="QR-код: открыть демо Ветмир на телефоне">
+              </figure>
             </div>
           </article>
           <article class="action-card action-card--contact" data-reveal>
@@ -331,7 +333,6 @@
               <a class="btn btn-primary btn-xl" href="https://t.me/maletskiy" target="_blank" rel="noopener">Написать в Telegram <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg></a>
               <a class="btn btn-outline btn-xl" href="mailto:maletskiy.designer@gmail.com">Написать на почту <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
             </div>
-            <p class="action-note action-note--full">Екатеринбург · пилот для ветеринарных аптек и зоомагазинов</p>
           </article>
         </div>
       </div>
@@ -425,6 +426,6 @@
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="vendor/lenis.min.js" defer></script>
-  <script src="landing.js?v=9" defer></script>
+  <script src="landing.js?v=10" defer></script>
 </body>
 </html>

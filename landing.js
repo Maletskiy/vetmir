@@ -127,7 +127,6 @@
     var revealEls = qsa("[data-reveal]");
     var splitEls = qsa("[data-split]");
     var heroEls = {
-      eyebrow: qs('[data-hero="eyebrow"]'),
       lead: qs('[data-hero="lead"]'),
       actions: qs('[data-hero="actions"]'),
       facts: qs('[data-hero="facts"]'),
@@ -141,7 +140,7 @@
 
     // Prepare initial states before the preloader lifts.
     window.gsap.set(heroWords, { yPercent: 125, opacity: 0 });
-    [heroEls.eyebrow, heroEls.lead, heroEls.actions, heroEls.facts].forEach(function (el) {
+    [heroEls.lead, heroEls.actions, heroEls.facts].forEach(function (el) {
       if (el) window.gsap.set(el, { y: 18, opacity: 0 });
     });
     if (heroEls.photo) window.gsap.set(heroEls.photo, { clipPath: "inset(0 0 100% 0)" });
@@ -190,7 +189,6 @@
     function playHero() {
       var tl = window.gsap.timeline({ defaults: { ease: "power3.out" } });
       tl.to(heroWords, { yPercent: 0, opacity: 1, duration: 0.95, stagger: 0.045 }, 0)
-        .to(heroEls.eyebrow, { y: 0, opacity: 1, duration: 0.7 }, 0)
         .to(heroEls.lead, { y: 0, opacity: 1, duration: 0.8 }, 0.22)
         .to(heroEls.actions, { y: 0, opacity: 1, duration: 0.8 }, 0.34)
         .to(heroEls.facts, { y: 0, opacity: 1, duration: 0.8 }, 0.46)
