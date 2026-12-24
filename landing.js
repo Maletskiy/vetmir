@@ -219,8 +219,8 @@
       // Gentle parallax on the editorial photo.
       var media = qs(".photo-break__media img");
       if (media) {
-        window.gsap.fromTo(media, { yPercent: -5 }, {
-          yPercent: 5, ease: "none",
+        window.gsap.fromTo(media, { yPercent: -4 }, {
+          yPercent: 4, ease: "none",
           scrollTrigger: { trigger: ".photo-break", start: "top bottom", end: "bottom top", scrub: true }
         });
       }

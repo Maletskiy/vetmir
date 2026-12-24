@@ -415,8 +415,8 @@ body.landing { background: var(--cream); }
 .note-sticker { background: var(--coral); }
 
 /* photo break */
-.photo-break { margin-inline: clamp(12px, 3vw, 36px); border-radius: clamp(32px, 5vw, 64px); }
-.photo-break__media img { opacity: .58; }
+.photo-break { margin-inline: clamp(12px, 3vw, 36px); margin-bottom: clamp(28px, 4vw, 56px); border-radius: clamp(32px, 5vw, 64px); }
+.photo-break__media img { position: absolute; left: 0; top: -6%; width: 100%; height: 112%; opacity: .58; }
 .photo-break::after { background: linear-gradient(90deg, rgba(24, 62, 87, .95) 0%, rgba(24, 62, 87, .7) 52%, rgba(24, 62, 87, .18) 100%); }
 .photo-break__caption { color: rgba(247, 240, 227, .82); }
 
