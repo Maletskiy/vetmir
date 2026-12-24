@@ -11,6 +11,7 @@
     chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
     close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+    brandMark: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#0E5A45"/><path d="M15 29 L17 11 L29 19 Z" fill="#F6F0E4"/><path d="M49 29 L47 11 L35 19 Z" fill="#F6F0E4"/><path d="M32 51 C23 44 16 38 16 28 C16 22 20 19 24 19 C27.5 19 30 20.5 32 24 C34 20.5 36.5 19 40 19 C44 19 48 22 48 28 C48 38 41 44 32 51 Z" fill="#F6F0E4"/><circle cx="32" cy="30" r="3.2" fill="#F2C14E"/></svg>',
     paw: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="7" cy="8" r="2"/><circle cx="12" cy="5.5" r="2"/><circle cx="17" cy="8" r="2"/><path d="M12 11c-2.8 0-5 2.2-5 4.6 0 1.6 1.3 2.4 2.6 2.4 1 0 1.7-.5 2.4-.5s1.4.5 2.4.5c1.3 0 2.6-.8 2.6-2.4C17 13.2 14.8 11 12 11z"/></svg>',
     heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg>',
     user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>',
@@ -98,7 +99,7 @@
       '</div>' +
       '<div class="container header-inner">' +
         '<a class="logo" href="index.html" aria-label="Ветмир — на главную">' +
-          '<span class="logo-mark">' + IC.paw + '</span>Ветмир' +
+          '<span class="logo-mark">' + IC.brandMark + '</span>Ветмир' +
         '</a>' +
         '<button class="catalog-btn" type="button" data-mega-toggle aria-expanded="false" aria-controls="mega-menu" aria-label="Каталог">' +
           IC.grid + '<span>Каталог</span>' +
@@ -428,7 +429,7 @@
           '<div class="footer-grid">' +
             '<div class="footer-col footer-brand">' +
               '<a class="logo" href="index.html" style="font-size:18px">' +
-                '<span class="logo-mark" style="width:30px;height:30px">' + IC.paw + '</span>Ветмир</a>' +
+                '<span class="logo-mark" style="width:30px;height:30px">' + IC.brandMark + '</span>Ветмир</a>' +
               '<p>Все ветклиники и зоомагазины города в одном месте. Первый регион — Екатеринбург.</p>' +
             '</div>' +
             '<div class="footer-col">' +

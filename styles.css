@@ -82,18 +82,19 @@ img, svg { display: block; max-width: 100%; }
   min-height: 68px;
 }
 .logo {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-weight: 700; font-size: 20px; letter-spacing: -0.02em;
+  display: inline-flex; align-items: center; gap: 9px;
+  font-family: var(--font-medeo-serif); font-weight: 400;
+  font-size: 24px; letter-spacing: -0.03em;
   color: var(--primary-dark);
   white-space: nowrap;
 }
 .logo-mark {
-  width: 34px; height: 34px; border-radius: 10px;
-  background: var(--primary); color: #fff;
+  width: 38px; height: 38px; border-radius: 50%;
+  background: transparent; color: #fff;
   display: grid; place-items: center;
   flex: none;
 }
-.logo-mark svg { width: 20px; height: 20px; }
+.logo-mark svg { width: 100%; height: 100%; }
 
 .header-city {
   display: inline-flex; align-items: center; gap: 6px;
@@ -522,8 +523,8 @@ img, svg { display: block; max-width: 100%; }
   .product-layout > aside { order: -1; }
 
   .header-cta .btn { padding: 0 12px; font-size: 14px; }
-  .logo { font-size: 18px; }
-  .logo-mark { width: 30px; height: 30px; }
+  .logo { font-size: 21px; }
+  .logo-mark { width: 32px; height: 32px; }
 }
 @media (max-width: 420px) {
   .drug-grid { grid-template-columns: 1fr; }
@@ -974,7 +975,7 @@ img, svg { display: block; max-width: 100%; }
   .catalog-btn { padding: 0 10px; min-height: 42px; }
   .catalog-btn span { display: none; }
   .header-action { padding: 0 8px; }
-  .logo { font-size: 18px; }
+  .logo { font-size: 20px; }
   .slide { min-height: 300px; padding: 24px 22px; }
   .slide-title { font-size: 26px; }
   .slide::after { width: 180px; height: 180px; right: -60px; bottom: -70px; }
