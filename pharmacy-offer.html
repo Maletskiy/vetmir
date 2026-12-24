@@ -13,7 +13,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" as="image" href="images/landing/hero-cat-dog.jpg">
   <link rel="stylesheet" href="medeo.css">
-  <link rel="stylesheet" href="landing.css?v=6">
+  <link rel="stylesheet" href="landing.css?v=7">
   <script>document.documentElement.classList.add('js');</script>
   <noscript><style>[data-preloader]{display:none!important}.faq-panel{grid-template-rows:1fr!important}</style></noscript>
 </head>
@@ -207,33 +207,33 @@
 
     <section class="section benefits" id="benefits">
       <div class="landing-container">
-        <div class="benefits-grid">
-          <div class="benefits-intro" data-reveal>
-            <h2 class="display display-sm" data-split>Витрина, кабинет и брони без собственного сайта</h2>
-            <p>Интерфейс уже готов: он понятен покупателю и удобен аптеке. Вам остаётся подтверждать брони и отпускать заказы</p>
-            <figure class="benefits-photo">
-              <img src="images/landing/dog-portrait.jpg" width="1200" height="799" alt="Золотистый ретривер" loading="lazy">
-              <figcaption>Питомец получает помощь, аптека получает клиента</figcaption>
-            </figure>
-          </div>
-          <div class="benefit-list">
-            <article class="benefit" data-reveal>
+        <div class="benefits-head" data-reveal>
+          <h2 class="display display-sm" data-split>Витрина, кабинет и брони без собственного сайта</h2>
+          <p>Интерфейс уже готов: он понятен покупателю и удобен аптеке. Вам остаётся подтверждать брони и отпускать заказы</p>
+        </div>
+        <div class="benefits-body">
+          <div class="benefit-list" data-reveal>
+            <article class="benefit">
               <span class="benefit__icon"><svg class="icon" aria-hidden="true"><use href="#i-shop"></use></svg></span>
               <div><h3>Вас видят в поиске</h3><p>Карточка аптеки на карте Екатеринбурга и в поиске по названию препарата</p></div>
             </article>
-            <article class="benefit" data-reveal>
+            <article class="benefit">
               <span class="benefit__icon"><svg class="icon" aria-hidden="true"><use href="#i-bell"></use></svg></span>
               <div><h3>Брони без звонков</h3><p>Клиент бронирует сам, вы подтверждаете наличие в кабинете</p></div>
             </article>
-            <article class="benefit" data-reveal>
+            <article class="benefit">
               <span class="benefit__icon"><svg class="icon" aria-hidden="true"><use href="#i-upload"></use></svg></span>
               <div><h3>Прайс, который у вас уже есть</h3><p>CSV, XLSX или выгрузка из 1С. Обновлять можно раз в сутки</p></div>
             </article>
-            <article class="benefit" data-reveal>
+            <article class="benefit">
               <span class="benefit__icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
               <div><h3>Без лишней работы</h3><p>Не нужны свой сайт, рекламный бюджет и отдельный менеджер</p></div>
             </article>
           </div>
+          <figure class="benefits-photo" data-reveal>
+            <img src="images/landing/dog-portrait.jpg" width="1200" height="799" alt="Золотистый ретривер" loading="lazy" decoding="async">
+            <figcaption>Питомец получает помощь, аптека получает клиента</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -425,6 +425,6 @@
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="vendor/lenis.min.js" defer></script>
-  <script src="landing.js?v=6" defer></script>
+  <script src="landing.js?v=7" defer></script>
 </body>
 </html>
