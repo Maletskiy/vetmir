@@ -148,7 +148,7 @@
 
     var crumb = document.querySelector("[data-breadcrumb-current]");
     if (crumb) crumb.textContent = drug.name;
-    document.title = drug.name + " — цены и наличие в аптеках Екатеринбурга | ВетРядом";
+    document.title = drug.name + " — цены и наличие в аптеках Екатеринбурга | Ветмир";
   }
 
   function renderSide() {

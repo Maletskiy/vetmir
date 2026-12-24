@@ -1,6 +1,6 @@
-# ВетРядом — прототип
+# Ветмир — прототип
 
-Демо: https://maletskiy.github.io/vetryadom/
+Демо: https://maletskiy.github.io/vetmir/
 
 Предложение для аптек: [pharmacy-offer.html](pharmacy-offer.html)
 

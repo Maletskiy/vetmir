@@ -97,8 +97,8 @@
         '</div>' +
       '</div>' +
       '<div class="container header-inner">' +
-        '<a class="logo" href="index.html" aria-label="ВетРядом — на главную">' +
-          '<span class="logo-mark">' + IC.paw + '</span>ВетРядом' +
+        '<a class="logo" href="index.html" aria-label="Ветмир — на главную">' +
+          '<span class="logo-mark">' + IC.paw + '</span>Ветмир' +
         '</a>' +
         '<button class="catalog-btn" type="button" data-mega-toggle aria-expanded="false" aria-controls="mega-menu" aria-label="Каталог">' +
           IC.grid + '<span>Каталог</span>' +
@@ -428,7 +428,7 @@
           '<div class="footer-grid">' +
             '<div class="footer-col footer-brand">' +
               '<a class="logo" href="index.html" style="font-size:18px">' +
-                '<span class="logo-mark" style="width:30px;height:30px">' + IC.paw + '</span>ВетРядом</a>' +
+                '<span class="logo-mark" style="width:30px;height:30px">' + IC.paw + '</span>Ветмир</a>' +
               '<p>Все ветклиники и зоомагазины города в одном месте. Первый регион — Екатеринбург.</p>' +
             '</div>' +
             '<div class="footer-col">' +
@@ -452,7 +452,7 @@
             '</div>' +
           '</div>' +
           '<div class="footer-note">' +
-            '<span>© 2026 ВетРядом · Демонстрационный прототип</span>' +
+            '<span>© 2026 Ветмир · Демонстрационный прототип</span>' +
             '<span>Цены, остатки и рейтинги вымышлены. Адреса и названия аптек — из открытых источников.</span>' +
           '</div>' +
         '</div>' +
