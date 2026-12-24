@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабинет аптеки — ВетРядом</title>
+  <meta name="theme-color" content="#0E5A45">
+  <link rel="stylesheet" href="medeo.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pharmacy.css">
+</head>
+<body>
+
+<header class="ph-header">
+  <div class="container ph-header-inner">
+    <a class="logo" href="index.html" aria-label="ВетРядом — на главную" style="font-size:18px">
+      <span class="logo-mark" style="width:30px;height:30px">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="7" cy="8" r="2"/><circle cx="12" cy="5.5" r="2"/><circle cx="17" cy="8" r="2"/><path d="M12 11c-2.8 0-5 2.2-5 4.6 0 1.6 1.3 2.4 2.6 2.4 1 0 1.7-.5 2.4-.5s1.4.5 2.4.5c1.3 0 2.6-.8 2.6-2.4C17 13.2 14.8 11 12 11z"/></svg>
+      </span>
+      ВетРядом
+    </a>
+    <span class="ph-divider" aria-hidden="true"></span>
+    <span class="ph-role">Кабинет аптеки</span>
+    <span class="ph-clinic">Заповедник · ул. Белинского, 112а</span>
+    <a class="btn btn-ghost btn-sm" href="index.html">На сайт</a>
+  </div>
+</header>
+
+<div class="container ph-layout">
+  <aside class="ph-side">
+    <div class="ph-side-clinic">
+      <span class="ph-avatar">З</span>
+      <div><strong>Заповедник</strong><span>ул. Белинского, 112а</span></div>
+    </div>
+    <nav class="ph-nav" aria-label="Разделы кабинета">
+      <button type="button" class="ph-tab is-active" data-ph-tab="overview">Обзор</button>
+      <button type="button" class="ph-tab" data-ph-tab="bookings">Брони <span class="ph-count" data-ph-count></span></button>
+      <button type="button" class="ph-tab" data-ph-tab="price">Прайс</button>
+      <button type="button" class="ph-tab" data-ph-tab="settings">Настройки</button>
+    </nav>
+    <p class="ph-side-note">Демо-режим. Данные хранятся в браузере.</p>
+  </aside>
+
+  <main class="ph-main" data-ph-root></main>
+</div>
+
+<script src="data.js"></script>
+<script src="catalog-data.js"></script>
+<script src="store.js"></script>
+<script src="pharmacy.js"></script>
+</body>
+</html>

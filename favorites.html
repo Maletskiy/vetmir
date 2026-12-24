@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Избранное — ВетРядом</title>
+  <meta name="theme-color" content="#0E5A45">
+  <link rel="stylesheet" href="medeo.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-header-search>
+
+<div data-site-header></div>
+
+<main id="main" data-favorites-page>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span>/</span>
+      <span style="color:var(--muted)">Избранное</span>
+    </nav>
+
+    <div class="page-title-row">
+      <div>
+        <h1>Избранное</h1>
+        <p class="pp-sub" data-favorites-count>0 товаров</p>
+      </div>
+      <a class="section-link" href="catalog.html">Перейти в каталог →</a>
+    </div>
+
+    <div class="empty-state" data-favorites-empty hidden>
+      <span class="empty-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg>
+      </span>
+      <h2>В избранном пока пусто</h2>
+      <p>Нажимайте на сердечко у товаров — они появятся здесь и будут ждать вас.</p>
+      <a class="btn btn-primary" href="catalog.html">Перейти в каталог</a>
+    </div>
+
+    <div class="drug-grid favorites-grid" data-favorites-grid></div>
+  </div>
+</main>
+
+<div data-site-footer></div>
+
+<script src="data.js"></script>
+<script src="catalog-data.js"></script>
+<script src="store.js"></script>
+<script src="reviews-data.js"></script>
+<script src="ratings.js"></script>
+<script src="layout.js"></script>
+<script src="app.js"></script>
+<script src="search.js"></script>
+</body>
+</html>

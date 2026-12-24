@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — ВетРядом</title>
+  <meta name="theme-color" content="#0E5A45">
+  <link rel="stylesheet" href="medeo.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-header-search>
+
+<div data-site-header></div>
+
+<main id="main" data-catalog-page>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span>/</span>
+      <span style="color:var(--muted)">Каталог</span>
+    </nav>
+
+    <div class="catalog-head">
+      <div>
+        <h1 data-catalog-title>Каталог</h1>
+        <p class="catalog-count" data-catalog-count></p>
+      </div>
+      <label class="sort">Сортировка
+        <select data-catalog-sort aria-label="Сортировка товаров">
+          <option value="popular">Сначала популярные</option>
+          <option value="price-asc">Сначала дешевле</option>
+          <option value="price-desc">Сначала дороже</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="catalog-layout">
+      <aside class="catalog-side" aria-label="Разделы каталога">
+        <div class="catalog-side-title">Разделы</div>
+        <div data-catalog-side></div>
+      </aside>
+      <div class="catalog-content">
+        <div class="chips catalog-chips" data-catalog-chips></div>
+        <div class="drug-grid catalog-grid" data-catalog-grid></div>
+        <div class="empty-state" data-catalog-empty hidden>
+          <h2>Ничего не нашли</h2>
+          <p>Попробуйте другое название или выберите раздел каталога.</p>
+          <a class="btn btn-primary" href="catalog.html">Сбросить фильтры</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div data-site-footer></div>
+
+<script src="data.js"></script>
+<script src="catalog-data.js"></script>
+<script src="store.js"></script>
+<script src="reviews-data.js"></script>
+<script src="ratings.js"></script>
+<script src="layout.js"></script>
+<script src="app.js"></script>
+<script src="search.js"></script>
+</body>
+</html>

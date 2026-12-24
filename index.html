@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ВетРядом — наличие ветпрепаратов в аптеках Екатеринбурга</title>
+  <meta name="description" content="Найдите ветпрепарат в наличии в аптеках и зоомагазинах Екатеринбурга: сравните цены, выберите ближайшую точку и забронируйте с самовывозом.">
+  <meta name="theme-color" content="#0E5A45">
+  <link rel="stylesheet" href="medeo.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-header-search>
+
+<div data-site-header></div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            Все аптеки города в одном месте
+          </span>
+          <h1>Найдите препарат <em>в ближайшей</em> аптеке</h1>
+          <p class="hero-lead">Сравните цены и наличие ветпрепаратов в аптеках и зоомагазинах Екатеринбурга. Забронируйте и заберите сегодня.</p>
+
+          <div class="search" data-search-form role="search">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+              <label class="sr-only" for="search-input">Название препарата или действующее вещество</label>
+              <input id="search-input" type="search" placeholder="Мильбемакс, Стронгхолд, капли от блох…" autocomplete="off" data-search-input aria-expanded="false">
+              <button class="search-clear" type="button" data-search-clear aria-label="Очистить поиск"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <button class="btn btn-primary" type="button" data-search-submit>Найти</button>
+            </div>
+            <div class="search-panel" data-search-dropdown role="dialog" aria-label="Поиск по каталогу"></div>
+            <button class="search-close" type="button" data-search-close aria-label="Закрыть поиск" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </div>
+
+          <div class="chips" aria-label="Популярные запросы">
+            <button class="chip" type="button" data-chip="milbemaks">Мильбемакс</button>
+            <button class="chip" type="button" data-chip="stronghold">Стронгхолд</button>
+            <button class="chip" type="button" data-chip="apokvel">Апоквел</button>
+            <button class="chip" type="button" data-chip="enroksil">Энроксил</button>
+            <button class="chip" type="button" data-chip="symparica">Симпарика</button>
+            <button class="chip" type="button" data-chip="drontal">Дронтал</button>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-badge">от 690 ₽</div>
+          <div class="hero-card">
+            <div class="hero-card-head">
+              <div>
+                <div class="hero-card-title">Мильбемакс</div>
+                <div class="hero-card-sub">мильбемицина оксим + празиквантел</div>
+              </div>
+              <div class="hero-card-price">
+                <b>690 ₽</b>
+                <span>минимальная цена</span>
+              </div>
+            </div>
+            <div class="hero-offers">
+              <div class="hero-offer">
+                <span class="name"><span class="dot"></span><span>Ветаптека Инвет · Белинского, 112а</span></span>
+                <b>690 ₽</b>
+              </div>
+              <div class="hero-offer">
+                <span class="name"><span class="dot"></span><span>ВетФарм · Чкалова, 239</span></span>
+                <b>710 ₽</b>
+              </div>
+              <div class="hero-offer">
+                <span class="name"><span class="dot"></span><span>Заповедник · Белинского, 112а</span></span>
+                <b>720 ₽</b>
+              </div>
+            </div>
+            <div class="hero-card-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              Данные обновляются каждый день
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>10</b><span>аптек и зоомагазинов в базе</span></div>
+        <div class="stat"><b>20</b><span>товаров в демо-каталоге</span></div>
+        <div class="stat"><b>24 ч</b><span>бронь держится до самовывоза</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER SLIDER -->
+  <section class="promo" id="promo">
+    <div class="container">
+      <div class="slider-wrap" data-slider></div>
+    </div>
+  </section>
+
+  <!-- POPULAR -->
+  <section class="section" id="popular">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Популярные товары</h2>
+          <p>Что чаще всего ищут в Екатеринбурге. Цены — от минимальной в городе.</p>
+        </div>
+        <a class="section-link" href="catalog.html">Весь каталог →</a>
+      </div>
+      <div class="drug-grid" data-popular></div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section" id="categories" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Категории</h2>
+          <p>Препараты, корма, зоотовары и уход — всё в одном каталоге.</p>
+        </div>
+      </div>
+      <div class="cat-grid" data-categories></div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section" id="how" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Как заказывать</h2>
+          <p>Поиск, сравнение цен и бронь занимают пару минут.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Найдите препарат</h3>
+          <p>Введите название или действующее вещество. Поиск понимает и бренды, и категории.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Сравните цены и наличие</h3>
+          <p>Увидите все аптеки, где препарат есть сейчас: цену, остаток и расстояние от вас.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Забронируйте и заберите</h3>
+          <p>Бронь держится 24 часа. Оплачиваете в аптеке при получении.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVANTAGES -->
+  <section class="section" id="advantages" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Почему это удобно</h2>
+        </div>
+      </div>
+      <div class="adv-grid">
+        <div class="adv">
+          <span class="adv-icon adv-icon-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18V9M10 18V5M16 18v-6M22 18H2"/></svg>
+          </span>
+          <h3>Сравнение цен</h3>
+          <p>Цены из нескольких аптек в одном списке. Видно, где дешевле и где ближе.</p>
+        </div>
+        <div class="adv">
+          <span class="adv-icon adv-icon-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </span>
+          <h3>Наличие онлайн</h3>
+          <p>Показываем остатки из прайсов аптек и обновляем их каждый день.</p>
+        </div>
+        <div class="adv">
+          <span class="adv-icon adv-icon-orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          </span>
+          <h3>Бронирование</h3>
+          <p>Бронь держится 24 часа. Забираете и платите в аптеке, без предоплаты.</p>
+        </div>
+        <div class="adv">
+          <span class="adv-icon adv-icon-violet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.8-7 10-4-2.2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <h3>Без наценок</h3>
+          <p>Сервис не добавляет свою наценку к цене препарата.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="section" id="map" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Аптеки на карте</h2>
+          <p>Выберите район или точку на карте — покажем адрес, режим работы и расстояние.</p>
+        </div>
+      </div>
+      <div class="map-layout">
+        <div class="map-wrap" data-home-map aria-label="Карта аптек Екатеринбурга">
+          <svg class="map-bg" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="400" height="300" fill="#E7EEE8"/>
+            <ellipse cx="72" cy="214" rx="58" ry="34" fill="#D9E6D9"/>
+            <ellipse cx="322" cy="72" rx="52" ry="30" fill="#D9E6D9"/>
+            <ellipse cx="300" cy="250" rx="44" ry="26" fill="#D9E6D9"/>
+            <path d="M-10 118 C 80 150, 140 88, 220 120 S 340 192, 420 150" fill="none" stroke="#C9DEE8" stroke-width="26" stroke-linecap="round"/>
+            <g stroke="#D2DDD4" stroke-width="4" fill="none">
+              <path d="M0 58 H400"/><path d="M0 100 H400"/><path d="M0 176 H400"/><path d="M0 232 H400"/>
+              <path d="M70 0 V300"/><path d="M140 0 V300"/><path d="M210 0 V300"/><path d="M280 0 V300"/><path d="M350 0 V300"/>
+            </g>
+            <g stroke="#DCE5DD" stroke-width="2" fill="none">
+              <path d="M0 130 H400"/><path d="M0 200 H400"/><path d="M105 0 V300"/><path d="M245 0 V300"/><path d="M315 0 V300"/>
+            </g>
+          </svg>
+          <div class="map-legend">Екатеринбург · демо-карта</div>
+        </div>
+        <div class="clinic-panel">
+          <div class="district-filter" data-district-filter aria-label="Фильтр по районам"></div>
+          <div class="clinic-list" data-clinic-list></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="section" id="partners" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Аптеки, подключённые к ВетРядом</h2>
+          <p>Точки, которые уже показывают наличие и принимают брони.</p>
+        </div>
+        <a class="section-link" href="pharmacy.html">Стать партнёром →</a>
+      </div>
+      <div class="partners">
+        <div class="partner"><span class="partner-logo" aria-hidden="true">З</span><div><strong>Заповедник</strong><small>ул. Белинского, 112а</small></div><span class="partner-rating">4,6</span></div>
+        <div class="partner"><span class="partner-logo" aria-hidden="true">И</span><div><strong>Ветаптека Инвет</strong><small>ул. Белинского, 112а</small></div><span class="partner-rating">4,5</span></div>
+        <div class="partner"><span class="partner-logo" aria-hidden="true">Н</span><div><strong>Клиника Неовит</strong><small>ул. Белинского, 112А</small></div><span class="partner-rating">4,7</span></div>
+        <div class="partner"><span class="partner-logo" aria-hidden="true">З</span><div><strong>Зоодоктор</strong><small>ул. Московская, 219</small></div><span class="partner-rating">4,8</span></div>
+        <div class="partner"><span class="partner-logo" aria-hidden="true">М</span><div><strong>Мир хвостатых</strong><small>ул. 8 Марта, 149</small></div><span class="partner-rating">4,4</span></div>
+        <div class="partner"><span class="partner-logo" aria-hidden="true">В</span><div><strong>ВетФарм</strong><small>ул. Чкалова, 239</small></div><span class="partner-rating">4,5</span></div>
+        <div class="partner"><span class="partner-logo" aria-hidden="true">Э</span><div><strong>Эфа</strong><small>ул. Б. Комиссаров, 95</small></div><span class="partner-rating">4,6</span></div>
+        <div class="partner"><span class="partner-logo" aria-hidden="true">Н</span><div><strong>Ника</strong><small>ул. 8 Марта, 204/2</small></div><span class="partner-rating">4,4</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Журнал</h2>
+          <p>Короткие статьи о здоровье питомцев и выборе препаратов.</p>
+        </div>
+        <a class="section-link" href="catalog.html">К каталогу →</a>
+      </div>
+      <div class="journal">
+        <a class="article" href="catalog.html?cat=vetfood">
+          <span class="article-tag">Советы</span>
+          <h3>Как выбрать лечебный корм при мочекаменной болезни</h3>
+          <p>Какие диеты назначают при МКБ и чем они отличаются.</p>
+          <span class="article-meta">6 минут чтения</span>
+        </a>
+        <a class="article" href="catalog.html?category=%D0%9E%D1%82%20%D0%B1%D0%BB%D0%BE%D1%85%20%D0%B8%20%D0%BA%D0%BB%D0%B5%D1%89%D0%B5%D0%B9">
+          <span class="article-tag">Здоровье</span>
+          <h3>Блохи и клещи: когда начинать обработку</h3>
+          <p>Почему нельзя ждать весны и как выбрать средство для питомца.</p>
+          <span class="article-meta">4 минуты чтения</span>
+        </a>
+        <a class="article" href="index.html#map">
+          <span class="article-tag">Сервис</span>
+          <h3>Где искать редкий препарат в городе</h3>
+          <p>Как найти аптеку с нужным остатком и не объезжать полгорода.</p>
+          <span class="article-meta">5 минут чтения</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Вопросы и ответы</h2>
+        </div>
+      </div>
+      <div class="faq" data-faq>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" data-faq-btn>
+            Как забронировать препарат?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Найдите препарат, выберите аптеку и нажмите «Забронировать». Аптека подтвердит наличие и позвонит вам.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" data-faq-btn>
+            Что значит «в наличии»?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Аптека передала остаток в день обновления. Перед визитом лучше дождаться подтверждения брони.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" data-faq-btn>
+            Можно ли заказать рецептурный препарат?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Рецептурные препараты отпускает сама аптека при предъявлении рецепта врача. Сервис не продаёт их напрямую.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" data-faq-btn>
+            Сколько хранится бронь?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Бронь действует 24 часа с момента подтверждения. Если не успеваете, позвоните в аптеку — срок можно продлить.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" data-faq-btn>
+            Как подключить аптеку?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Оставьте заявку в кабинете аптеки или напишите нам. Выгрузка прайса занимает пару минут, размещение бесплатное.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR PHARMACIES -->
+  <section class="section" id="for-pharmacies" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>Вы владелец ветаптеки или зоомагазина?</h2>
+          <p>Подключите витрину бесплатно. Клиенты увидят наличие и смогут забронировать товар, а вы — новых покупателей без рекламы.</p>
+        </div>
+        <a class="btn btn-ghost btn-lg" href="pharmacy.html">Подключить аптеку</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div data-site-footer></div>
+
+<script src="data.js"></script>
+<script src="catalog-data.js"></script>
+<script src="store.js"></script>
+<script src="reviews-data.js"></script>
+<script src="ratings.js"></script>
+<script src="layout.js"></script>
+<script src="app.js"></script>
+<script src="search.js"></script>
+</body>
+</html>
