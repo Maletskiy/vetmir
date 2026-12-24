@@ -251,9 +251,9 @@ section[id] { scroll-margin-top: 104px; }
 .action-card p { max-width: 420px; font-size: 15px; line-height: 1.6; opacity: .78; }
 .action-card__bottom { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: auto; }
 .action-card--demo .btn-sun { box-shadow: 0 14px 30px -16px rgba(0, 0, 0, .4); }
-.action-qr { position: absolute; top: clamp(26px, 4vw, 44px); right: clamp(26px, 4vw, 44px); display: flex; flex-direction: column; align-items: center; gap: 8px; width: 150px; }
+.action-qr { position: absolute; top: clamp(26px, 4vw, 44px); right: clamp(26px, 4vw, 44px); display: flex; flex-direction: row-reverse; align-items: flex-start; gap: 12px; width: auto; }
 .action-qr img { width: 150px; height: 150px; padding: 10px; border-radius: 18px; background: #fff; }
-.action-qr figcaption { max-width: 150px; font-family: var(--mono); font-size: 12px; line-height: 1.35; color: rgba(246, 240, 228, .75); text-align: center; }
+.action-qr figcaption { max-width: 110px; font-family: var(--mono); font-size: 12px; line-height: 1.35; color: rgba(246, 240, 228, .75); text-align: left; }
 .action-note { margin-top: 22px; font-size: 12px; opacity: .65; }
 .action-card p.action-note--full { width: 100%; max-width: none; margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(14, 63, 49, .18); }
 
@@ -302,8 +302,8 @@ section[id] { scroll-margin-top: 104px; }
   .hero-grid { grid-template-columns: 1fr; gap: 48px; min-height: 0; }
   .hero-visual { min-height: 560px; max-width: 520px; width: 100%; margin: 0 auto; }
   .statement-grid, .showcase-head, .benefits-head, .how-head, .pricing-head, .actions-head, .faq-grid { grid-template-columns: 1fr; gap: 28px; }
-  .feature-strip { grid-template-columns: 1fr; }
-  .feature { padding: 24px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .feature-strip { grid-template-columns: 1fr; border-top: 0; }
+  .feature { margin-top: 32px; padding: 24px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .feature:first-child { padding-top: 24px; border-top: 1px solid var(--line); }
   .benefit-list { grid-template-columns: 1fr 1fr; }
   .benefits-body { grid-template-columns: 1fr; gap: 24px; }
@@ -361,8 +361,8 @@ section[id] { scroll-margin-top: 104px; }
   .benefit-list { grid-template-columns: 1fr; }
   .benefit { min-height: 0; }
   .how-head p, .pricing-head p, .actions-head p { font-size: 16px; }
-  .steps { grid-template-columns: 1fr; }
-  .step { padding: 24px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .steps { grid-template-columns: 1fr; border-top: 0; }
+  .step { margin-top: 32px; padding: 24px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .step:first-child { padding-top: 24px; border-top: 1px solid var(--line); }
   .price-card { padding: 24px; }
   .price-value { font-size: 78px; }
@@ -371,9 +371,9 @@ section[id] { scroll-margin-top: 104px; }
   .action-card__copy { padding-top: 120px; }
   .action-card__bottom { gap: 16px; }
   .action-card__bottom .btn { width: 100%; }
-  .action-qr { width: 120px; }
+  .action-qr { width: auto; gap: 10px; }
   .action-qr img { width: 120px; height: 120px; padding: 8px; }
-  .action-qr figcaption { max-width: 120px; }
+  .action-qr figcaption { max-width: 84px; }
   .faq-btn { padding-top: 20px; padding-bottom: 20px; }
   .footer-top { grid-template-columns: 1fr; gap: 30px; }
   .footer-bottom { flex-direction: column; gap: 8px; }
