@@ -172,6 +172,30 @@
       write(KEYS.orders, arr);
       return order;
     },
+    addQuickOrder: function (drugId, clinicId, price, name, phone) {
+      var drug = findDrug(drugId);
+      var clinic = findClinic(clinicId);
+      if (!drug || !clinic) return null;
+      var currentUser = this.getUser();
+      var order = {
+        id: "VR-" + String(Date.now()).slice(-6),
+        createdAt: Date.now(),
+        dateText: new Date().toLocaleDateString("ru-RU", { day: "2-digit", month: "long", year: "numeric" }),
+        user: currentUser ? currentUser.email : (phone || name || "Гость"),
+        contactName: name || "",
+        contactPhone: phone || "",
+        items: [{
+          id: drug.id, name: drug.name, price: Number(price), qty: 1,
+          clinicId: clinic.id, clinicName: clinic.name, clinicAddress: clinic.address
+        }],
+        total: Number(price),
+        status: "Новый"
+      };
+      var arr = read(KEYS.orders) || [];
+      arr.push(order);
+      write(KEYS.orders, arr);
+      return order;
+    },
     addSampleOrder: function () {
       var arr = read(KEYS.orders) || [];
       var samples = [

@@ -943,6 +943,8 @@
       ok = setError(name, name.value.trim().length >= 2) && ok;
       ok = setError(phone, phone.value.trim().length >= 5) && ok;
       if (!ok) return;
+      var order = S.addQuickOrder(drug.id, c.id, p, name.value.trim(), phone.value.trim());
+      if (!order) return;
       modalBody.innerHTML = "" +
         '<div class="modal-head">' +
           "<h2>Бронирование</h2>" +
@@ -950,7 +952,7 @@
         "</div>" +
         '<div class="modal-success">' +
           '<div class="ok">' + IC.check + "</div>" +
-          "<h3>Бронь отправлена</h3>" +
+          "<h3>Бронь " + esc(order.id) + " отправлена</h3>" +
           "<p>" + esc(c.name) + " подтвердит наличие в течение 15 минут и позвонит по номеру " + esc(phone.value.trim()) + ".</p>" +
           '<button type="button" class="btn btn-primary" style="margin-top:20px" data-modal-close>Понятно</button>' +
         "</div>";
