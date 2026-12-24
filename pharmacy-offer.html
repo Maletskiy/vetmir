@@ -13,7 +13,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" as="image" href="images/landing/hero-cat-dog.jpg">
   <link rel="stylesheet" href="medeo.css">
-  <link rel="stylesheet" href="landing.css?v=3">
+  <link rel="stylesheet" href="landing.css?v=4">
   <script>document.documentElement.classList.add('js');</script>
   <noscript><style>[data-preloader]{display:none!important}.faq-panel{grid-template-rows:1fr!important}</style></noscript>
 </head>
@@ -330,6 +330,10 @@
         <div class="action-grid">
           <article class="action-card action-card--demo" data-reveal>
             <span class="action-num">01</span>
+            <figure class="action-qr">
+              <img src="qr-vetmir.png" width="150" height="150" alt="QR-код: открыть демо Ветмир на телефоне">
+              <figcaption>наведите камеру телефона</figcaption>
+            </figure>
             <div class="action-card__copy">
               <p class="action-kicker">Демо</p>
               <h3>Пройдите путь покупателя</h3>
@@ -337,25 +341,21 @@
             </div>
             <div class="action-card__bottom">
               <a class="btn btn-sun btn-xl" href="index.html">Открыть демо <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
-              <figure class="demo-qr">
-                <img src="qr-vetmir.png" width="120" height="120" alt="QR-код: открыть демо Ветмир на телефоне">
-                <figcaption>наведите камеру телефона</figcaption>
-              </figure>
+              <a class="btn btn-outline-light btn-xl" href="pharmacy.html">Открыть кабинет аптеки <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
             </div>
-            <a class="action-minor" href="pharmacy.html">Открыть кабинет аптеки <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
           </article>
           <article class="action-card action-card--contact" data-reveal>
             <span class="action-num">02</span>
             <div class="action-card__copy">
               <p class="action-kicker">Контакт</p>
-              <h3>Обсудим ваш прайс</h3>
+              <h3>Обсудим<br>ваш прайс</h3>
               <p>Покажем, как это будет выглядеть на вашем ассортименте, и пришлём короткое предложение в PDF</p>
             </div>
-            <div class="action-card__bottom action-card__bottom--column">
+            <div class="action-card__bottom">
               <a class="btn btn-primary btn-xl" href="https://t.me/maletskiy" target="_blank" rel="noopener">Написать в Telegram <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg></a>
-              <a class="action-email" href="mailto:maletskiy.designer@gmail.com">maletskiy.designer@gmail.com</a>
+              <a class="btn btn-primary btn-xl" href="mailto:maletskiy.designer@gmail.com">Написать на почту <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
             </div>
-            <p class="action-note">Екатеринбург · пилот для ветеринарных аптек и зоомагазинов</p>
+            <p class="action-note action-note--full">Екатеринбург · пилот для ветеринарных аптек и зоомагазинов</p>
           </article>
         </div>
       </div>
@@ -453,6 +453,6 @@
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="vendor/lenis.min.js" defer></script>
-  <script src="landing.js?v=3" defer></script>
+  <script src="landing.js?v=4" defer></script>
 </body>
 </html>
